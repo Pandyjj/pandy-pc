@@ -1,0 +1,55 @@
+.hero {
+  grid-template-columns: minmax(300px, .92fr) minmax(0, 1.08fr) !important;
+  gap: clamp(28px, 5vw, 70px);
+  min-height: 620px;
+  align-items: center;
+}
+
+.pc-card {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.hero-copy {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+@media (max-width: 850px) {
+  .hero {
+    grid-template-columns: minmax(265px, .9fr) minmax(250px, 1.1fr) !important;
+    gap: 22px;
+    padding: 28px 18px 60px;
+    min-height: 500px;
+  }
+
+  .hero h1 { font-size: clamp(28px, 5vw, 40px) !important; margin: 18px 0; }
+  .hero-copy > p { font-size: 14px; }
+  .tag { font-size: 10px; }
+  .actions { margin: 22px 0 18px; flex-wrap: wrap; }
+  .primary, .secondary { padding: 12px 14px; font-size: 13px; }
+  .trust { gap: 10px; flex-direction: column; }
+  .pc-card { transform: none; padding: 13px; border-radius: 20px; }
+  .screen { height: 235px; padding: 16px; }
+  .terminal { gap: 8px; font-size: 10px; }
+  .terminal b { font-size: 15px; margin-bottom: 4px; }
+  .terminal span { padding-bottom: 6px; }
+  .terminal strong { padding: 7px; }
+  .spec { padding: 13px 5px 2px; font-size: 12px; }
+}
+
+@media (max-width: 540px) {
+  .hero {
+    grid-template-columns: minmax(205px, .9fr) minmax(190px, 1.1fr) !important;
+    gap: 12px;
+    padding-inline: 10px;
+  }
+
+  .hero h1 { font-size: 25px !important; }
+  .hero-copy > p { font-size: 12px; }
+  .tag { padding: 6px 8px; }
+  .screen { height: 205px; padding: 12px; }
+  .terminal { font-size: 9px; }
+  .spec small { font-size: 8px; }
+  .spec b { font-size: 10px; }
+}

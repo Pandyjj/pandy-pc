@@ -1,0 +1,6 @@
+@media (min-width: 851px) {
+  .pc-card {
+    order: -1;
+    transform: rotate(-2deg) translateY(-34px);
+  }
+}
